@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Strapa.AI · Capa WhatsApp · V3 Gelo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#F4F7FC}
+  .cover{width:1640px;height:856px;position:relative;overflow:hidden;color:#0A0E14;font-family:'Inter',sans-serif;
+    background:
+      radial-gradient(760px 560px at 100% 0%, rgba(46,107,255,.10), transparent 62%),
+      linear-gradient(180deg,#F7F9FD,#EEF2F9);}
+
+  /* faixa azul-marinho à direita: bloco de peso, eco das peças sólidas da logo */
+  .slab{position:absolute;right:0;top:0;width:560px;height:856px;background:#0B1A2F;
+    clip-path:polygon(130px 0,100% 0,100% 100%,0 100%)}
+  .slab::after{content:"";position:absolute;inset:0;
+    background:radial-gradient(520px 520px at 80% 20%, rgba(46,107,255,.30), transparent 65%)}
+
+  /* bloco esquerdo */
+  .left{position:absolute;left:120px;top:96px;width:900px}
+  .logo{display:flex;align-items:center;gap:20px}
+  .logo img{height:68px;width:auto}
+  .wm{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;letter-spacing:-.03em;line-height:1}
+  .wm span{color:#2E6BFF}
+
+  .kick{margin-top:62px;font-weight:700;font-size:16px;letter-spacing:.32em;text-transform:uppercase;color:#2E6BFF}
+  .rule{width:64px;height:3px;background:#2E6BFF;margin:20px 0 28px}
+  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:74px;line-height:1.0;letter-spacing:-.04em;max-width:860px}
+  h1 span{color:#2E6BFF}
+
+  /* serviços em duas colunas, com régua fina */
+  .svc{position:absolute;left:120px;top:500px;width:860px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  .svc div{display:flex;align-items:center;gap:18px;height:58px;border-top:1px solid rgba(10,14,20,.12);font-size:23px;font-weight:600}
+  .svc div:nth-last-child(-n+2){border-bottom:1px solid rgba(10,14,20,.12)}
+  .svc b{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;color:#2E6BFF;width:28px}
+
+  /* painel direito */
+  .right{position:absolute;right:120px;top:96px;width:330px;height:664px;color:#F5F8FF;z-index:2;
+    display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right}
+  .big{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:200px;line-height:.8;letter-spacing:-.06em;color:#F5F8FF}
+  .big small{display:block;font-family:'Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#2E6BFF;margin-top:30px}
+  .r-txt{font-size:22px;line-height:1.5;color:rgba(245,248,255,.68)}
+  .r-txt b{color:#F5F8FF;font-weight:600}
+  .r-foot{font-size:18px;font-weight:500;color:rgba(245,248,255,.62);line-height:1.7}
+  .r-foot span{color:#F5F8FF;font-weight:600}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="slab"></div>
+
+  <div class="left">
+    <div class="logo"><img src="assets/logo-icon-fundo-claro.png" alt=""><div class="wm">Strapa<span>.AI</span></div></div>
+    <div class="kick">IA e presença digital</div>
+    <div class="rule"></div>
+    <h1>Presença digital que traz <span>cliente para dentro.</span></h1>
+  </div>
+
+  <div class="svc">
+    <div><b>01</b>Sites profissionais</div>
+    <div><b>04</b>Tráfego pago · Google e Meta</div>
+    <div><b>02</b>Conteúdo para Instagram</div>
+    <div><b>05</b>Dashboards de resultado</div>
+    <div><b>03</b>Atendimento no WhatsApp</div>
+    <div><b>06</b>Estratégia de conteúdo</div>
+  </div>
+
+  <div class="right">
+    <div class="big">06<small>Serviços</small></div>
+    <div class="r-txt">Do primeiro clique no Google<br><b>à conversa no WhatsApp.</b></div>
+    <div class="r-foot"><span>@strapa.ai</span><br>Curitiba e região</div>
+  </div>
+</div>
+</body>
+</html>

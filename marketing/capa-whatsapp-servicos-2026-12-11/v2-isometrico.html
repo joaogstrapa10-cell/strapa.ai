@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Strapa.AI · Capa WhatsApp · V2 Isométrico</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#07111F}
+  .cover{width:1640px;height:856px;position:relative;overflow:hidden;color:#F5F8FF;font-family:'Inter',sans-serif;
+    background:
+      radial-gradient(820px 620px at 74% 50%, rgba(46,107,255,.22), transparent 64%),
+      linear-gradient(120deg,#07111F 0%,#0B1A2F 50%,#0A1830 100%);}
+
+  /* grade isométrica (mesmo ângulo de 30° das peças da logo), esmaecida nas bordas */
+  .iso{position:absolute;inset:0;opacity:.55;
+    -webkit-mask-image:radial-gradient(900px 560px at 72% 50%,#000 10%,transparent 75%);
+            mask-image:radial-gradient(900px 560px at 72% 50%,#000 10%,transparent 75%)}
+
+  /* topo */
+  .top{position:absolute;left:120px;right:120px;top:96px;display:flex;justify-content:space-between;align-items:center}
+  .logo{display:flex;align-items:center;gap:18px}
+  .logo img{height:64px;width:auto}
+  .wm{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1}
+  .wm span{color:#2E6BFF}
+  .loc{font-weight:700;font-size:15px;letter-spacing:.32em;text-transform:uppercase;color:rgba(245,248,255,.55);display:flex;align-items:center;gap:14px}
+  .loc i{width:28px;height:2px;background:#2E6BFF;display:block}
+
+  /* headline */
+  .head{position:absolute;left:120px;top:262px;width:540px}
+  .kick{font-weight:700;font-size:16px;letter-spacing:.32em;text-transform:uppercase;color:#2E6BFF}
+  .rule{width:64px;height:3px;background:#2E6BFF;margin:20px 0 30px}
+  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:68px;line-height:1.02;letter-spacing:-.035em}
+  h1 span{color:rgba(245,248,255,.48)}
+  .sub{margin-top:28px;font-size:23px;line-height:1.5;color:rgba(245,248,255,.62);max-width:470px}
+
+  /* cartões de serviço 3×2 */
+  .grid{position:absolute;left:720px;top:262px;width:800px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{height:196px;border-radius:14px;padding:26px 24px;position:relative;
+    background:linear-gradient(160deg,rgba(18,38,63,.92),rgba(11,26,47,.82));
+    border:1px solid rgba(245,248,255,.10);
+    box-shadow:0 18px 40px rgba(0,0,0,.28), inset 0 1px 0 rgba(245,248,255,.06);
+    display:flex;flex-direction:column;justify-content:space-between}
+  .card .n{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;color:#2E6BFF;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+  .card .n::before{content:"";width:8px;height:8px;background:#2E6BFF;border-radius:1px}
+  .card h3{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:27px;line-height:1.08;letter-spacing:-.02em}
+  .card p{text-wrap:balance;margin-top:9px;font-size:16px;line-height:1.4;color:rgba(245,248,255,.55)}
+  .card.hl{background:linear-gradient(160deg,#2E6BFF,#1E54E0);border-color:rgba(255,255,255,.18)}
+  .card.hl .n{color:#F5F8FF}.card.hl .n::before{background:#F5F8FF}
+  .card.hl p{color:rgba(245,248,255,.82)}
+
+  .foot{position:absolute;left:720px;top:706px;width:800px;display:flex;justify-content:space-between;font-size:18px;font-weight:500;color:rgba(245,248,255,.55)}
+  .foot b{color:#F5F8FF;font-weight:600}
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg class="iso" width="1640" height="856" viewBox="0 0 1640 856">
+    <defs>
+      <pattern id="p" width="64" height="36.95" patternUnits="userSpaceOnUse">
+        <path d="M0 0 L64 36.95 M64 0 L0 36.95 M0 0 V36.95" stroke="rgba(110,150,255,.22)" stroke-width="1" fill="none"/>
+      </pattern>
+    </defs>
+    <rect width="1640" height="856" fill="url(#p)"/>
+  </svg>
+
+  <div class="top">
+    <div class="logo"><img src="assets/logo-icon-fundo-escuro.png" alt=""><div class="wm">Strapa<span>.AI</span></div></div>
+    <div class="loc"><i></i>Curitiba e região</div>
+  </div>
+
+  <div class="head">
+    <div class="kick">O que a gente faz</div>
+    <div class="rule"></div>
+    <h1>Seu negócio aparece, <span>atende e vende.</span></h1>
+    <div class="sub">Inteligência artificial e presença digital para negócios locais.</div>
+  </div>
+
+  <div class="grid">
+    <div class="card hl"><div class="n">01</div><div><h3>Sites</h3><p>Rápidos e fáceis de achar no Google</p></div></div>
+    <div class="card"><div class="n">02</div><div><h3>Instagram</h3><p>Carrosséis e posts com padrão de marca</p></div></div>
+    <div class="card"><div class="n">03</div><div><h3>WhatsApp</h3><p>Atendimento organizado e no automático</p></div></div>
+    <div class="card"><div class="n">04</div><div><h3>Tráfego pago</h3><p>Anúncios no Google e Instagram</p></div></div>
+    <div class="card"><div class="n">05</div><div><h3>Dashboards</h3><p>Seus números num só painel</p></div></div>
+    <div class="card"><div class="n">06</div><div><h3>Estratégia</h3><p>Plano de conteúdo com direção</p></div></div>
+  </div>
+
+  <div class="foot"><span>Fale com a gente <b>por aqui mesmo</b></span><span>@strapa.ai</span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Strapa.AI · Capa WhatsApp · V1 Assinatura</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#0B1A2F}
+  /* 1640×856 · conteúdo crítico dentro da faixa 2.35:1 (y 79–777)
+     canto inferior esquerdo livre para a foto de perfil */
+  .cover{width:1640px;height:856px;position:relative;overflow:hidden;color:#F5F8FF;font-family:'Inter',sans-serif;
+    background:
+      radial-gradient(900px 640px at 92% 0%, rgba(46,107,255,.20), transparent 62%),
+      radial-gradient(760px 520px at 0% 100%, rgba(46,107,255,.07), transparent 60%),
+      linear-gradient(180deg,#0C1C33 0%,#0B1A2F 55%,#09162A 100%);}
+
+  /* moldura fina, sensação de peça impressa */
+  .frame{position:absolute;inset:40px;border:1px solid rgba(245,248,255,.08);border-radius:2px}
+  .tick{position:absolute;width:14px;height:14px;border-color:#2E6BFF;border-style:solid}
+  .tl{left:40px;top:40px;border-width:2px 0 0 2px}.tr{right:40px;top:40px;border-width:2px 2px 0 0}
+  .bl{left:40px;bottom:40px;border-width:0 0 2px 2px}.br{right:40px;bottom:40px;border-width:0 2px 2px 0}
+
+  /* coluna esquerda: marca */
+  .brand{position:absolute;left:128px;top:150px;width:700px}
+  .kick{font-weight:700;font-size:17px;letter-spacing:.32em;text-transform:uppercase;color:#2E6BFF}
+  .rule{width:64px;height:3px;background:#2E6BFF;margin:22px 0 46px}
+  .logo{display:flex;align-items:center;gap:26px}
+  .logo img{height:112px;width:auto}
+  .wm{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:108px;letter-spacing:-.035em;line-height:1}
+  .wm span{color:#2E6BFF}
+  .tag{margin-top:40px;font-size:34px;line-height:1.38;font-weight:400;color:rgba(245,248,255,.66);max-width:620px}
+  .tag b{color:#F5F8FF;font-weight:600}
+
+  /* divisor vertical */
+  .vline{position:absolute;left:868px;top:150px;width:1px;height:556px;
+    background:linear-gradient(180deg,transparent,rgba(245,248,255,.16) 18%,rgba(245,248,255,.16) 82%,transparent)}
+
+  /* coluna direita: serviços */
+  .svc{position:absolute;left:940px;top:150px;width:572px}
+  .svc-h{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:15px;letter-spacing:.32em;text-transform:uppercase;color:rgba(245,248,255,.5);padding-bottom:20px}
+  .svc-h em{font-style:normal;color:#2E6BFF}
+  ol{list-style:none;border-top:1px solid rgba(245,248,255,.14)}
+  li{display:grid;grid-template-columns:72px 1fr;align-items:center;height:76px;border-bottom:1px solid rgba(245,248,255,.10)}
+  li .n{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;color:#2E6BFF;letter-spacing:.02em}
+  li .t{font-size:27px;font-weight:600;letter-spacing:-.005em}
+  li .t small{font-size:20px;font-weight:400;color:rgba(245,248,255,.5);margin-left:10px}
+
+  .foot{position:absolute;right:128px;top:708px;display:flex;gap:34px;align-items:center;font-size:19px;font-weight:500;color:rgba(245,248,255,.62);letter-spacing:.02em}
+  .foot i{width:6px;height:6px;border-radius:50%;background:#2E6BFF;display:inline-block}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="frame"></div>
+  <div class="tick tl"></div><div class="tick tr"></div><div class="tick bl"></div><div class="tick br"></div>
+
+  <div class="brand">
+    <div class="kick">IA e presença digital</div>
+    <div class="rule"></div>
+    <div class="logo">
+      <img src="assets/logo-icon-fundo-escuro.png" alt="">
+      <div class="wm">Strapa<span>.AI</span></div>
+    </div>
+    <div class="tag">Presença digital que traz<br><b>cliente para dentro</b> do seu negócio.</div>
+  </div>
+
+  <div class="vline"></div>
+
+  <div class="svc">
+    <div class="svc-h"><span>Serviços</span><em>06</em></div>
+    <ol>
+      <li><span class="n">01</span><span class="t">Sites profissionais</span></li>
+      <li><span class="n">02</span><span class="t">Conteúdo para Instagram</span></li>
+      <li><span class="n">03</span><span class="t">Atendimento no WhatsApp</span></li>
+      <li><span class="n">04</span><span class="t">Tráfego pago <small>Google e Meta</small></span></li>
+      <li><span class="n">05</span><span class="t">Dashboards de resultado</span></li>
+      <li><span class="n">06</span><span class="t">Estratégia de conteúdo</span></li>
+    </ol>
+  </div>
+
+  <div class="foot"><span>Curitiba e região</span><i></i><span>@strapa.ai</span></div>
+</div>
+</body>
+</html>
